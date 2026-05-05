@@ -73,5 +73,4 @@ tasks stats
 npm test
 ```
 
-## License
-MIT — Kenza Nabaghi
+
